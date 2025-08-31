@@ -1,0 +1,18 @@
+setcpm(120/4)
+
+_$: s("[bd bd] * 2 ~ ~ ~").slow(2).gain(1.2)
+
+_$: note("48 55 60 67").sound("strings").slow(4).gain(1)
+
+_$: s("bd [~ bd] sd bd").fast(2)
+
+_$: s("hh*16").gain(0.2)
+
+_$: note("40 43 47 50").sound("gm_electric_guitar_jazz")
+.slow(slider(2, 1, 2, 1))
+.gain(0.9)
+
+_$: note("60 62 64 67 69 71 74 76")
+.sound("gm_electric_guitar_muted")
+.density(2)
+.gain(1)
