@@ -1,0 +1,25 @@
+///////////////////////////////////////////////////
+// SOULJA BOY YOUUUUUUUUUUUUUUUUUUUUUU
+//////////////////////////////////////////////////
+
+
+// Kick drum on beats 1 and 3, no effect needed so wrap with identity function
+$: s("bd").every(1, x => x).sometimesBy(0.5, x => x.speed("0.9")).gain(0.2)
+
+// Snap clap on beats 2 and 4, offset with timing to play every other beat
+$: s("sd").every(2, x => x).fast(2).gain(0.2) // plays snap every other beat
+
+// Closed hi-hat 8th notes
+$: s("hh").fast(8).gain(0.1)
+
+// Steel drum melody riff cycling through notes
+$: note("<c4 g4 a#4 c4 g4 a#4>")
+.fast(2)
+.sound("gm_steel_drums:4")
+
+// Reverse crash at every 4th cycle using rev() inside every()
+$: s("cr").every(4, x => x.rev()).gain(0.3)
+
+// Optional piano low note every 4 cycles
+$: note("c2 ~ ~ ~ ~").sound("gm_piano").gain(0.4)
+

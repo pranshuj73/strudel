@@ -1,0 +1,17 @@
+setcpm(120/4)
+
+$: note("<[C, E, A] [C, E, A] [C, E, A] [C, E, A] [C, E, A] [C, E, A] [C, E, A] [C, E, A] [B, E, A] [B, E, A] [B, E, A] [B, E, G] [B, E, G] [B, E, G]>")
+.fast(slider(5, 1, 5, 4))
+.room(1.4)
+.gain(0.6)
+.sound("gm_electric_guitar_jazz:9")
+
+$: note("<E A B E A B E>")
+.room(8)
+.gain(0.2)
+.sound("gm_piano:9")
+
+$: s("~ ~ bd ~").fast(4).gain(0.4)
+.stack([
+  s("hh").fast(16).gain(0.3)
+])

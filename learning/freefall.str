@@ -1,0 +1,15 @@
+setcpm(120/4)
+
+// $: note("60 64 67 71 67 64")
+
+$: n(irand(10).sub(7).seg(2)).scale("c:minor")
+.lpf(200).lpenv(2).lpq(slider(4, 1, 4, 1))
+.fast(6)
+.ifm(mousey.range(-3,9))
+._scope()
+
+$: s("[bd bd ~] * 2").gain(0.2).stack([
+  s("hh").fast("<6>").gain(0.1),
+  s("rim").fast(3).gain(0.1)
+])
+._punchcard()
