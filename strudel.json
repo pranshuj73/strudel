@@ -1,0 +1,6 @@
+{
+  "_base": "https://raw.githubusercontent.com/pranshuj73/strudel/main/",
+  "breaks": [
+    "samples/under_your_spell.mp3"
+  ]
+}
